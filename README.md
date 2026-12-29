@@ -5,6 +5,7 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 ## Isi Repositori
 
 - [Bagian 1 - Pengenalan Struktur Dokumen HTML](01-pengenalan-struktur-dokumen/) - struktur dasar, elemen, tag, atribut, dan komentar
+- [Bagian 2 - Elemen Teks dan Pemformatan](02-elemen-teks-dan-pemformatan/) - heading, paragraf, quote, dan pemformatan teks
 
 ## Tujuan
 
