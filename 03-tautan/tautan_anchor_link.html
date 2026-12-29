@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagian 3 - Tautan | Anchor Link</title>
+</head>
+<body id="atas">
+    <h1>Sejarah Singkat HTML</h1>
+
+    <p>
+        Berikut adalah sejarah singkat HTML yang dapat dijadikan referensi untuk memahami perkembangan bahasa markup ini dari awal hingga saat ini.
+    </p>
+
+    <h2>Daftar Isi</h2>
+    <p>
+        <a href="#awal-mula">Awal mula di CERN</a><br>
+        <a href="#jadi-standar">HTML jadi standar</a><br>
+        <a href="#xhtml">Jalan memutar bernama XHTML</a><br>
+        <a href="#html5">HTML5</a><br>
+        <a href="#pisah-lagi">Pisah lagi, lalu bersatu</a>
+    </p>
+
+    <h2 id="awal-mula">Awal mula di CERN (1989-1991)</h2>
+    <p>
+        HTML diciptakan oleh Tim Berners-Lee, ilmuwan Inggris yang kerja di CERN, laboratorium fisika di Swiss. Tahun 1989 de usul sistem untuk berbagi dokumen antar komputer pakai hypertext, yaitu teks yang pu link ke teks lain. Usulan itu yang jadi World Wide Web. Kalau ko mau baca usul aslinya, ada di situs <a href="https://www.w3.org/History/1989/proposal.html" target="_blank" rel="noopener">W3C</a>.
+    </p>
+    <p>
+        Masalah yang de mau selesaikan itu sederhana: peneliti di CERN datang dari banyak negara, pakai komputer yang beda-beda, dan dokumennya tersebar di mana-mana. Tra ada cara gampang untuk loncat dari satu dokumen ke dokumen lain. Makanya de bikin tiga hal sekaligus: HTML untuk menulis dokumennya, HTTP untuk mengirim dokumennya, dan URL untuk alamat dokumennya. Tiga-tiganya masih kitorang pakai sampai hari ini.
+    </p>
+    <p>
+        Tahun 1991 de terbitkan daftar tag HTML pertama, isinya cuma 18 elemen. Sedikit sekali, tapi sebagian masih kitorang pakai sampai sekarang persis sama: heading h1 sampai h6, paragraf, link, daftar, dan address. Jadi tag yang sa pelajari di <a href="../02-elemen-teks-dan-pemformatan/">bagian 2</a> itu umurnya su lebih dari 30 tahun.
+    </p>
+    <p>
+        Website pertama di dunia juga lahir tahun 1991, alamatnya <a href="http://info.cern.ch" target="_blank" rel="noopener">info.cern.ch</a>, isinya penjelasan soal World Wide Web itu sendiri. Halaman itu masih bisa dibuka sampai sekarang. Tahun 1993 browser Mosaic muncul dan untuk pertama kalinya gambar bisa tampil di dalam halaman pakai tag img. Dari situ web yang tadinya cuma teks mulai kelihatan seperti majalah, dan orang-orang mulai ramai pakai.
+    </p>
+
+    <h2 id="jadi-standar">HTML jadi standar (1995-1999)</h2>
+    <p>
+        Awalnya HTML tra pu standar resmi, tiap browser bikin caranya sendiri. Ini bikin pusing, karena halaman yang tampil bagus di satu browser bisa berantakan di browser lain. Baru tahun 1995 HTML 2.0 terbit sebagai standar resmi pertama, isinya termasuk form, jadi untuk pertama kalinya pengunjung bisa isi data dan kirim balik, tra cuma baca.
+    </p>
+    <p>
+        Setahun sebelumnya, 1994, Tim Berners-Lee bikin W3C, organisasi yang tugasnya mengurus standar web supaya semua browser sepakat. Tahun 1997 W3C keluarkan HTML 3.2 yang tambah tabel. Di zaman itu tabel bukan cuma untuk data, tapi dipakai untuk mengatur tata letak seluruh halaman, karena belum ada cara lain.
+    </p>
+    <p>
+        Lalu HTML 4.01 keluar tahun 1999. Ini penting karena di situ mulai dipisah: HTML urus struktur, tampilan urusannya CSS. Sebelum itu orang atur warna dan posisi pakai tag HTML seperti font dan center. Tag-tag itu sekarang su tra dipakai lagi, dan kalau ko ketemu di kode lama, itu tanda kodenya dari zaman dulu.
+    </p>
+    <p>
+        Zaman ini juga zaman perang browser antara Netscape dan Internet Explorer. Dua-duanya berlomba tambah fitur sendiri yang tra ada di standar, supaya orang terkunci pakai browser mereka. Akibatnya pengembang web harus bikin halaman dua versi. Pelajaran dari zaman itu yang bikin standar web sekarang dijaga ketat.
+    </p>
+
+    <h2 id="xhtml">Jalan memutar bernama XHTML (2000-2009)</h2>
+    <p>
+        Tahun 2000 keluar XHTML 1.0, yaitu HTML 4.01 yang ditulis ulang pakai aturan XML yang ketat. Semua tag harus huruf kecil, semua harus ditutup, tag kosong harus pakai garis miring seperti br dengan garis miring di belakang. Salah sedikit saja, halaman bisa tra tampil sama sekali, browser langsung berhenti dan kasih pesan error.
+    </p>
+    <p>
+        Idenya sebenarnya bagus: kalau semua halaman rapi dan ketat, mesin gampang membacanya. Tapi kenyataannya web su terlanjur penuh halaman yang tra rapi, dan browser yang menolak menampilkan halaman cuma gara-gara satu tag lupa ditutup akan ditinggal penggunanya. Jadi aturan ketat itu tra pernah benar-benar jalan.
+    </p>
+    <p>
+        Banyak pengembang tra suka karena terlalu kaku. Tahun 2004 orang-orang dari Apple, Mozilla, dan Opera bikin kelompok sendiri namanya <a href="https://whatwg.org" target="_blank" rel="noopener">WHATWG</a> untuk lanjutkan HTML dengan cara yang lebih praktis dan tetap cocok deng halaman lama. Prinsip mereka: jangan rusak web yang su ada. Akhirnya W3C menyerah soal XHTML, tahun 2009 pengembangan XHTML 2.0 resmi dihentikan, dan W3C ikut jalan WHATWG.
+    </p>
+
+    <h2 id="html5">HTML5 (2008-2014)</h2>
+    <p>
+        Hasil kerja WHATWG itu HTML5. Drafnya keluar 2008, resmi jadi standar tahun 2014. HTML5 tambah banyak hal baru: video dan audio tanpa plugin, canvas untuk gambar, dan elemen semantik seperti header, nav, section, article, dan footer. Dulu untuk putar video di web orang harus pasang Flash, sekarang cukup satu tag video saja.
+    </p>
+    <p>
+        HTML5 juga yang bikin penulisan HTML jadi lebih sederhana. Deklarasi di baris pertama yang dulu panjang sekali sekarang cukup <code>&lt;!DOCTYPE html&gt;</code> seperti yang sa pakai di semua catatan ini. Meta charset juga jadi pendek. Semua disederhanakan supaya manusia gampang menulisnya, dan browser yang kerja keras menebak maksudnya kalau ada yang kurang rapi.
+    </p>
+    <p>
+        Waktu itu W3C dan WHATWG kerja sama bikin HTML5. W3C yang dulu mau tinggalkan HTML akhirnya balik dan pakai hasil kerja WHATWG sebagai dasar. Tapi kerja sama itu tra lama, karena dong pu cara pikir beda.
+    </p>
+
+    <h2 id="pisah-lagi">Pisah lagi, lalu bersatu (2011-2019)</h2>
+    <p>
+        Bentroknya bukan soal tag, tapi soal cara kerja. W3C mau dokumen yang selesai, dibekukan, lalu dikasih nomor versi, seperti buku yang dicetak. Habis HTML5 selesai, lanjut HTML 5.1, 5.2, dan seterusnya. WHATWG tra setuju. Menurut dong, HTML itu tra pernah selesai, karena browser terus berubah dan kesalahan di dokumen harus langsung diperbaiki, bukan tunggu versi berikutnya.
+    </p>
+    <p>
+        Tahun 2011 WHATWG buang angka 5 dari nama dokumennya dan sebut akan <a href="https://html.spec.whatwg.org" target="_blank" rel="noopener">Living Standard</a>, standar yang hidup. Tahun 2012 dong resmi pisah jalan deng W3C. Sejak itu ada dua dokumen HTML resmi yang jalan sendiri-sendiri.
+    </p>
+    <p>
+        W3C tetap lanjut deng nomor versinya: HTML5 resmi tahun 2014, HTML 5.1 tahun 2016, HTML 5.2 tahun 2017, dan sempat siapkan HTML 5.3. Sementara WHATWG terus perbarui Living Standard-nya hampir tiap hari, tanpa nomor. Isi dua dokumen itu sebagian besar sama, tapi beda-beda tipis di beberapa tempat, dan itu bikin pengembang bingung harus ikut yang mana.
+    </p>
+    <p>
+        Salah satu bedanya itu soal tag cite yang sa pelajari di bagian 2. Menurut W3C, nama orang boleh masuk di dalam tag cite. Menurut WHATWG, tag cite cuma untuk judul karya seperti judul buku atau film, nama orang tra boleh. Dua aturan resmi, isinya bertentangan.
+    </p>
+    <p>
+        Akhirnya tanggal 28 Mei 2019 dong tanda tangan kesepakatan untuk bersatu lagi. Isinya: HTML dikerjakan di WHATWG sebagai Living Standard, W3C berhenti bikin versi sendiri dan HTML 5.3 dibatalkan, lalu W3C tugasnya mengesahkan potret berkala dari dokumen WHATWG itu. Jadi yang menang cara WHATWG.
+    </p>
+    <p>
+        Makanya sekarang HTML tra pu nomor versi dan tra akan ada HTML6. Yang kitorang pelajari ini Living Standard, dokumen yang terus hidup dan berubah sedikit demi sedikit. Nama HTML5 masih sering dipakai orang, tapi itu sekarang cuma sebutan umum untuk HTML modern, bukan nama versi resmi lagi.
+    </p>
+    <p>
+        Sumber sejarah ini dari <a href="https://id.wikipedia.org/wiki/HTML" target="_blank" rel="noopener">Wikipedia, artikel HTML</a>, sa tulis ulang pakai bahasa sendiri.
+    </p>
+
+    <p>
+        <a href="#atas">Kembali ke atas</a>
+    </p>
+</body>
+</html>
