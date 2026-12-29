@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagian 2 - Elemen Teks dan Pemformatan</title>
+</head>
+<body>
+    <h1>Bagian 2 - Elemen Teks dan Pemformatan</h1>
+
+    <p>Ini adalah catatan belajar HTML bagian 2 yang berisikan pembelajaran tentang elemen teks dan pemformatan.</p>
+
+    <h2>Elemen Judul (Heading)</h2>
+
+    <h1>Judul (Heading - Paling Penting) 1</h1>
+    <h2>Judul (Heading - Subjudul) 2</h2>
+    <h3>Judul (Heading) 3</h3>
+    <h4>Judul (Heading) 4</h4>
+    <h5>Judul (Heading) 5</h5>
+    <h6>Judul (Heading) 6</h6>
+
+    <p>Catatan: contoh di atas memakai h1 sampai h6 sekaligus karena sedang belajar. Di halaman sungguhan, h1 idealnya cuma satu sebagai judul utama, dan urutan heading tra boleh lompat-lompat biar screen reader bisa baca akan sebagai daftar isi.</p>
+
+    <h2>Elemen Paragraf</h2>
+
+    <p>Paragraf 1</p>
+    <p>
+        Paragraf 2 dengan Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione, corporis! Autem natus alias dolore sint voluptates nisi, earum fugiat repudiandae possimus laboriosam excepturi incidunt aut quasi ad ullam nihil dolor.
+    </p>
+
+    <h3>Tag br, hr, dan wbr</h3>
+
+    <p>
+        Tag <code>br</code> digunakan untuk pindah baris tanpa membuat paragraf baru. Tag <code>hr</code> digunakan untuk membuat garis horizontal sebagai pemisah topik. Keduanya termasuk elemen hampa atau elemen void jadi tra pu tag penutup.
+    </p>
+
+    <p>
+        Ini baris pertama.<br>
+        Ini baris kedua setelah tag br.
+    </p>
+
+    <hr>
+
+    <p>Paragraf ini ada di bawah garis hr.</p>
+
+    <p>
+        Tag <code>wbr</code> memberi tahu browser titik yang boleh dipakai untuk memotong kata yang sangat panjang kalau layarnya sempit. Contohnya: kata<wbr>yang<wbr>sangat<wbr>panjang<wbr>sekali. Di layar lebar tampilannya biasa saja, di layar sempit browser boleh memotongnya di titik itu. Tag ini juga elemen void, sama seperti br dan hr.
+    </p>
+
+    <h2>Elemen Pre (biasa dong pake buat code)</h2>
+    <p>
+        Tag <code>pre</code> biasanya digunakan untuk menampilkan teks yang su diformat sebelumnya, seperti kode program. Teks di dalam tag <code>pre</code> akan mempertahankan spasi dan baris baru sesuai deng yang ditulis di dalamnya. Kalau isinya kode, bungkus lagi deng tag <code>code</code> di dalamnya.
+    </p>
+    <pre><code>nama = "kodingcen"
+print("Hello, " + nama + "!")</code></pre>
+
+    <p>Hasil:</p>
+
+    <pre><samp>Hello, kodingcen!</samp></pre>
+
+    <h3>
+        Tag <code>code</code>, <code>kbd</code>, <code>samp</code>, dan <code>var</code>
+    </h3>
+
+    <p>
+        Tag <code>code</code> untuk potongan kode di tengah kalimat, seperti yang sa pakai di seluruh catatan ini. Tag <code>kbd</code> untuk tombol keyboard yang harus ditekan. Tag <code>samp</code> untuk contoh keluaran dari program. Tag <code>var</code> untuk nama variabel dalam matematika atau pemrograman.
+    </p>
+
+    <p>Contoh penggunaannya:</p>
+    <p>
+        Tekan <kbd>Ctrl</kbd> + <kbd>S</kbd> untuk menyimpan. Program akan menampilkan <samp>File tersimpan</samp>. Di rumus itu, <var>x</var> adalah variabelnya.
+    </p>
+
+    <h2>Elemen Quote</h2>
+
+    <blockquote>
+        <p>Ini adalah contoh quote yang sederhana.</p>
+    </blockquote>
+
+    <blockquote>
+        <p>Ini adalah contoh quote deng penulisnya atau mungkin yang lain contohnya pembuat, pembicara, atau orang yang dikutip. Biasanya nama orangnya ditulis biasa di dalam tag <code>footer</code>, sedangkan tag <code>cite</code> itu untuk judul karyanya, misalnya judul buku atau film.</p>
+        <footer>- John Doe, dalam buku <cite>Belajar HTML</cite></footer>
+    </blockquote>
+
+    <p>
+        Kalau kutipannya pendek dan ada di tengah kalimat, pakai tag <code>q</code>. Contohnya: kemarin de bilang <q>belajar HTML tu seru</q>. Tanda kutipnya ditambahkan otomatis oleh browser.
+    </p>
+
+    <p>
+        Tag <code>abbr</code> digunakan untuk singkatan, kepanjangannya ditulis di atribut <code>title</code>. Contohnya: sa belajar <abbr title="HyperText Markup Language">HTML</abbr> hari ini. Coba arahkan kursor ke kata HTML-nya.
+    </p>
+
+    <p>Tag <code>address</code> digunakan untuk informasi kontak penulis atau pemilik halaman:</p>
+    <address>
+        Ditulis oleh kodingcen.<br>
+        Indonesia, Papua Tengah, Nabire
+    </address>
+
+    <p>
+        Tag <code>time</code> digunakan untuk tanggal dan waktu, supaya mesin de bisa membacanya deng pasti lewat atribut <code>datetime</code>. Contohnya: catatan ini dibuat pada <time datetime="2026-12-29">29 Desember 2026</time>. Teks yang tampil untuk kitorang manusia, isi datetime untuk mesin.
+    </p>
+
+    <p>
+        Tag <code>bdo</code> digunakan untuk membalik arah teks. Contohnya: <bdo dir="rtl">teks ini dibalik</bdo>.
+    </p>
+
+    <h2>Tag Teks dan Pemformatan Lainnya:</h2>
+
+    <h3>Tag <code>b</code> dan tag <code>strong</code></h3>
+
+    <p>
+        Kedua tag ini digunakan untuk menebalkan teks, tapi tag <code>strong</code> memiliki makna semantik yang lebih kuat, menunjukkan bahwa teks tersebut penting. Screen reader akan membacanya deng penekanan, jadi lebih bagus untuk aksesibilitas dibandingkan tag <code>b</code> yang cuma menebalkan tampilan.
+    </p>
+
+    <p>Contoh penggunaan tag <code>b</code> dan tag <code>strong</code>:</p>
+
+    <p>
+        Ini adalah teks biasa, <b>ini adalah teks yang ditebalkan deng tag b</b>, dan <strong>ini adalah teks yang ditebalkan deng tag strong</strong>.
+    </p>
+
+    <h3>Tag <code>i</code> dan tag <code>em</code></h3>
+
+    <p>
+        Kedua tag ini digunakan untuk memiringkan teks, tapi tag <code>em</code> memiliki makna semantik yang lebih kuat, menunjukkan bahwa teks tersebut diberi penekanan. Screen reader akan membacanya deng nada yang ditekankan, sedangkan tag <code>i</code> cuma memiringkan tampilan, biasanya untuk istilah asing atau nama kapal dan sejenisnya.
+    </p>
+
+    <p>Contoh penggunaan tag <code>i</code> dan tag <code>em</code>:</p>
+
+    <p>
+        Ini adalah teks biasa, <i>ini adalah teks yang dimiringkan deng tag i</i>, dan <em>ini adalah teks yang dimiringkan deng tag em</em>.
+    </p>
+
+    <h3>Tag <code>u</code></h3>
+
+    <p>
+        Tag <code>u</code> digunakan untuk menggarisbawahi teks yang diberi anotasi khusus, misalnya kata yang salah eja. Tapi sebaiknya dihindari untuk teks biasa karena orang akan mengira itu link.
+    </p>
+
+    <p>Contoh penggunaan tag <code>u</code>:</p>
+    <p>
+        Ini adalah teks biasa, <u>ini adalah teks yang digarisbawahi deng tag u</u>.
+    </p>
+
+    <h3>Tag <code>mark</code></h3>
+
+    <p>
+        Tag <code>mark</code> digunakan untuk menyorot teks, biasanya deng latar belakang kuning, misalnya hasil pencarian yang cocok deng kata kunci.
+    </p>
+
+    <p>Contoh penggunaan tag <code>mark</code>:</p>
+    <p>
+        Ini adalah teks biasa, <mark>ini adalah teks yang disorot deng tag mark</mark>.
+    </p>
+
+    <h3>Tag <code>sub</code> dan tag <code>sup</code></h3>
+
+    <p>
+        Tag <code>sub</code> digunakan untuk menampilkan teks sebagai subskrip (teks kecil di bawah garis dasar), sedangkan tag <code>sup</code> digunakan untuk menampilkan teks sebagai superskrip (teks kecil di atas garis dasar). Biasanya dipakai untuk rumus kimia dan pangkat matematika.
+    </p>
+
+    <p>Contoh penggunaan tag <code>sub</code> dan tag <code>sup</code>:</p>
+    <p>
+        Ini adalah teks biasa, H<sub>2</sub>O adalah rumus kimia untuk air, dan E = mc<sup>2</sup> adalah persamaan terkenal dari Einstein.
+    </p>
+
+    <h3>Tag <code>del</code> dan tag <code>ins</code></h3>
+
+    <p>
+        Kedua tag ini digunakan untuk menandai teks yang dihapus atau ditambahkan, misalnya saat ada revisi dokumen atau harga coret di toko online. Tag <code>del</code> untuk yang dihapus, tag <code>ins</code> untuk yang ditambahkan.
+    </p>
+
+    <p>Contoh penggunaan tag <code>del</code> dan tag <code>ins</code>:</p>
+    <p>
+        Ini adalah teks biasa, <del>ini adalah teks yang dihapus</del> dan <ins>ini adalah teks yang ditambahkan</ins>.
+    </p>
+
+    <h3>Tag <code>s</code></h3>
+
+    <p>
+        Tag <code>s</code> digunakan untuk teks yang su tra relevan lagi, misalnya harga lama. Bedanya deng <code>del</code>: <code>del</code> artinya teks itu dihapus dari dokumen, sedangkan <code>s</code> artinya teksnya masih ditampilkan tapi su tra berlaku.
+    </p>
+
+    <p>Contoh penggunaan tag <code>s</code>:</p>
+    <p>
+        Harga awal <s>Rp100.000</s>, sekarang Rp75.000.
+    </p>
+
+    <h3>Tag <code>small</code></h3>
+
+    <p>
+        Tag <code>small</code> digunakan untuk catatan samping berukuran kecil, misalnya hak cipta dan syarat ketentuan di bagian bawah halaman.
+    </p>
+
+    <p>Contoh penggunaan tag <code>small</code>:</p>
+
+    <p>
+        Ini adalah teks biasa, <small>ini adalah teks yang lebih kecil deng tag small</small>.
+    </p>
+
+    <h3>Tag <code>span</code></h3>
+
+    <p>
+        Tag <code>span</code> adalah wadah kosong untuk sepotong teks di dalam baris. Tag ini tra punya makna dan tra mengubah tampilan apa pun sendirian. Kegunaannya baru terasa nanti saat belajar CSS dan JavaScript, untuk memberi gaya atau mengubah sebagian teks saja tanpa mengganggu sisanya.
+    </p>
+
+    <p>Contoh penggunaan tag <code>span</code>:</p>
+    <p>
+        Ini adalah teks biasa, <span>ini adalah teks di dalam span</span>, tampilannya sama persis karena belum diberi CSS.
+    </p>
+</body>
+</html>
