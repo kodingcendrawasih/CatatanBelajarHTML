@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!-- deklarasi tipe dokumen supaya browser tau kalo dokumen yang kitong tulis adalah HTML (HTML5), klo tra pake nan browser de render kitong pu dokumen dalam mode jadul (quirks mode) -->
+<html lang="id-ID"> <!-- bahasa dokumen yang kitong pakai. id kecil itu kode bahasa Indonesia, ID besar itu kode negara Indonesia. kalo inggris amerika pake en-US, en itu bahasanya, US itu negaranya -->
+<head> <!-- bagian head ini isinya informasi tentang dokumen, bukan isi dokumen itu sendiri. de tra tampil di area halaman, kecuali title yang tampil di tab browser -->
+    <meta charset="UTF-8"> <!-- karakter encoding yang kitong pakai, UTF-8 ini standar encoding yang paling umum dipakai di internet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- viewport untuk menyesuaikan tampilan dokumen pada perangkat mobile -->
+    <title>Bagian 1 - Struktur Dasar HTML</title> <!-- judul dokumen yang akan tampil di tab browser -->
+</head>
+<body> <!-- bagian body ini isinya isi dokumen, isi ini yang akan tampil di browser -->
+    <h1>Catatan Belajar HTML | Bagian 1</h1> <!-- heading 1, judul utama halaman -->
+    <p>Ini adalah catatan belajar HTML bagian 1.</p> <!-- paragraf, isi dari halaman -->
+
+    <!--
+    --- Elemen HTML adalah blok bangunan dasar dari sebuah halaman web. Elemen HTML terdiri dari tag pembuka, konten, dan tag penutup.
+    --- Contoh elemen HTML:
+    <tag>Konten</tag>
+    -->
+
+    <!--
+    --- Tag HTML adalah kata kunci untuk menandai awal dan akhir sebuah elemen. Tag penutup ada garis miring (/) sebelum nama tag.
+    --- Contoh tag HTML:
+    <tag> - Tag pembuka
+    Konten - Konten dari elemen
+    </tag> - Tag penutup
+
+    ** Tag tanpa penutup (void element) adalah tag yang de tra pu konten, jadi de tra perlu tag penutup.
+    --- Contoh tag tanpa penutup:
+    <meta charset="UTF-8"> - Tag untuk info dokumen, yang kitong pakai di head di atas
+    <img src="gambar.jpg" alt="Deskripsi Gambar"> - Tag untuk menyisipkan gambar
+    <br> - Tag untuk membuat baris baru
+    -->
+
+    <!--
+    --- Atribut HTML adalah informasi tambahan pada sebuah elemen untuk mengubah perilaku atau tampilannya. Formatnya nama="nilai", ditulis di dalam tag pembuka.
+    --- id: identitas unik pada sebuah elemen.
+    --- class: kelas untuk mengelompokkan elemen yang karakteristiknya sama.
+    --- src: sumber file yang akan digunakan, seperti gambar atau video.
+    --- href: tautan ke halaman web lain.
+    --- alt: deskripsi alternatif gambar, untuk pembaca layar dan tampil kalo gambar gagal dimuat.
+    --- style: gaya CSS langsung pada elemen.
+    --- title: informasi tambahan yang muncul waktu kursor diarahkan ke elemen.
+    --- Contoh atribut HTML:
+    <img src="gambar.jpg" alt="Deskripsi Gambar"> - Atribut src dan alt
+    <a href="https://www.example.com" title="Kunjungi Situs">Kunjungi Situs</a> - Atribut href dan title
+    <p id="paragraf1" class="teks-merah" style="color: red;">Ini adalah paragraf deng id, class, dan style.</p> - Atribut id, class, dan style
+    -->
+
+    <!--
+    Komentar ini tra akan tampil di browser, ini hanya untuk catatan kitong sendiri atau orang lain yang membaca kode kitong.
+    Komentar bisa ditulis di mana saja di dalam dokumen HTML, tapi komentar tra bisa bersarang di dalam komentar lain.
+    Contohnya ya semua komentar yang tahambur dari atas sampe bawah ini.
+    -->
+</body>
+</html>
