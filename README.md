@@ -1,10 +1,10 @@
 # Catatan Belajar HTML Koding Cendrawasih
 
-Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalur pembelajaran di internet contohnya W3Schools dan MDN
+Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalur pembelajaran di internet antara lain: W3Schools dan MDN.
 
 ## Isi Repositori
 
-- `index.html` - halaman pertama saya berisi catatan belajar html
+- [Bagian 1 - Pengenalan Struktur Dokumen HTML](01-pengenalan-struktur-dokumen/) - struktur dasar, elemen, tag, atribut, dan komentar
 
 ## Tujuan
 
