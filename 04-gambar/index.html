@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id-ID">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagian 4 - Gambar</title>
+
+    <link rel="icon" href="../images/bumi_berputar.gif" type="image/gif">
+</head>
+<body>
+    <h1>Bagian 4 - Gambar</h1>
+
+    <p>Ini adalah catatan belajar HTML bagian 4 yang berisikan pembelajaran tentang gambar.</p>
+
+    <h2>Elemen Gambar (Image)</h2>
+
+    <p>
+        Elemen gambar digunakan untuk menyisipkan gambar pada halaman web. Elemen ini menggunakan tag <code>img</code> deng atribut <code>src</code> untuk menentukan sumber gambar dan atribut <code>alt</code> untuk memberikan teks alternatif jika gambar tra dapat ditampilkan karena alasan tertentu.
+    </p>
+
+    <p>Contoh penggunaan elemen gambar:</p>
+
+    <p>menyisipkan gambar eksternal</p>
+    <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Contoh Gambar Trulli" width="300">
+
+    <p>menyisipkan gambar internal</p>
+    <img src="../images/dog.jpg" alt="Contoh Gambar Internal" width="300">
+
+    <h2>Favicon</h2>
+
+    <p>
+        Favicon adalah ikon kecil yang muncul di tab browser ketika mengunjungi sebuah situs web. Favicon biasanya berukuran 16x16 piksel atau 32x32 piksel dan dapat berupa file gambar deng format .ico, .png, atau .gif. Untuk menambahkan favicon ke halaman web, kitong dapat menggunakan tag <code>link</code> di dalam elemen <code>head</code> deng atribut <code>rel="icon"</code> dan <code>href</code> yang menunjuk ke lokasi file favicon.
+    </p>
+
+    <h2>Peta Gambar (Image Map)</h2>
+
+    <p>
+        Peta gambar adalah sebuah gambar yang memiliki area-area tertentu yang dapat diklik untuk mengarahkan pengguna ke halaman web lain atau melakukan tindakan tertentu. Peta gambar dibuat menggunakan elemen <code>map</code> dan <code>area</code>. Elemen <code>map</code> digunakan untuk mendefinisikan peta gambar, sedangkan elemen <code>area</code> digunakan untuk menentukan area-area yang dapat diklik pada gambar.
+    </p>
+
+    <p>Contoh penggunaan peta gambar:</p>
+
+    <img src="../images/negara.png" alt="Peta Dunia" usemap="#worldmap" width="600">
+
+    <map name="worldmap">
+        <area shape="circle" coords="88,165,58" href="https://id.wikipedia.org/wiki/Indonesia" alt="Indonesia" title="Indonesia">
+        <area shape="circle" coords="228,165,58" href="https://id.wikipedia.org/wiki/Belanda" alt="Belanda" title="Belanda">
+        <area shape="circle" coords="370,165,58" href="https://id.wikipedia.org/wiki/Argentina" alt="Argentina" title="Argentina">
+        <area shape="circle" coords="512,165,58" href="https://id.wikipedia.org/wiki/Brasil" alt="Brasil" title="Brasil">
+    </map>
+
+    <h2>Elemen Picture</h2>
+
+    <p>
+        Elemen <code>picture</code> digunakan untuk menampilkan gambar yang berbeda tergantung ukuran layar. Di dalamnya ada elemen <code>source</code> deng atribut <code>media</code> untuk menentukan syarat lebar layar dan atribut <code>srcset</code> untuk menentukan file gambarnya. Browser akan memakai <code>source</code> pertama yang syaratnya cocok. Di bagian paling bawah tetap harus ada elemen <code>img</code> sebagai gambar bawaan, dan atribut <code>alt</code> nempel di <code>img</code> itu.
+    </p>
+
+    <picture>
+        <source media="(max-width: 500px)" srcset="../images/dog.jpg">
+        <source media="(max-width: 600px)" srcset="../images/bumi_berputar.gif">
+
+        <img src="../images/kura_kura.jpg" alt="Contoh gambar" width="300">
+    </picture>
+
+    <h2>Atribut srcset dan sizes</h2>
+
+    <p>
+        Atribut <code>srcset</code> dan <code>sizes</code> digunakan untuk kasih browser pilihan file dari gambar yang sama dalam ukuran file yang berbeda. Browser yang pilih sendiri file mana yang diunduh, tergantung lebar layar, supaya layar kecil tra perlu unduh file besar. Angka seperti <code>400w</code> itu lebar asli file-nya dalam piksel. Ukuran tampil gambar tetap diatur atribut <code>width</code> atau CSS, bukan oleh <code>srcset</code>.
+    </p>
+
+    <img src="../images/dog.jpg" alt="Contoh Gambar" width="300"
+         srcset="../images/dog-400.jpg 400w,
+                 ../images/dog-800.jpg 800w"
+         sizes="(max-width: 800px) 100vw, 50vw">
+</body>
+</html>
