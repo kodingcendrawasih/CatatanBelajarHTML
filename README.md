@@ -7,6 +7,7 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 1 - Pengenalan Struktur Dokumen HTML](01-pengenalan-struktur-dokumen/) - struktur dasar, elemen, tag, atribut, dan komentar
 - [Bagian 2 - Elemen Teks dan Pemformatan](02-elemen-teks-dan-pemformatan/) - heading, paragraf, quote, dan pemformatan teks
 - [Bagian 3 - Tautan atau Link](03-tautan/) - elemen tautan, jenis-jenis dan contoh penggunaan ancor link atau bookmark
+- [Bagian 4 - Gambar](04-gambar/) - elemen img, favicon, map, picture
 
 ## Tujuan
 
