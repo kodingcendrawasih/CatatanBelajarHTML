@@ -16,7 +16,10 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 10 - Kode Komputer](10-kode-komputer/) - elemen code, kbd, pre, var, samp
 - [Bagian 11 - Tabel](11-tabel/) - tabel
 - [Bagian 12 - Dialog](12-dialog/) - dialog
-
+- [Bagian 13 - Details](13-details/) - details
+- [Bagian 14 - Elemen Semantik](14-elemen-semantik/) - elemen semantik
+- [Bagian 15 - Entitas, Simbol, Emoji](15-entitas-simbol-emoji/) - elemen, simbol, emoji
+- [Bagian 16 - Head](16-head/) - head
 
 ## Tujuan
 
