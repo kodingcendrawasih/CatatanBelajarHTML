@@ -18,4 +18,4 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 
 ## Tentang Saya
 
-Saya adalah seorang yang baru akhir-akhir ini senang belajar. Dunia Informatika adalah targetnya dan sekarang saya sedang belajar pengembangan web dengan catatan pertama yaitu Balajar HTML yang nantinya akan berlanjut ke CSS dan JS karena ketiganya adalah teknologi dasar yang harus di kuasi oleh seorang pengembang web.
+Saya adalah seorang yang baru akhir-akhir ini senang belajar. Dunia Informatika adalah targetnya dan sekarang saya sedang belajar pengembangan web dengan catatan pertama yaitu Balajar HTML yang nantinya akan berlanjut ke CSS dan JS karena ketiganya adalah teknologi dasar yang harus di kuasai oleh seorang pengembang web.
