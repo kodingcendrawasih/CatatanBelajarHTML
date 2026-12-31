@@ -12,6 +12,7 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 6 - Elemen Blok dan Elemen Inline-Blok](06-elemen-blok-dan-elemen-inline-blok/) - elemen blok dan elemen inline block
 - [Bagian 7 - Atribut](07-atribut/) - atribut, atribut global, atribut khusus 
 - [Bagian 8 - Iframe](08-iframe/) - iframe
+- [Bagian 9 - File Path](09-file-path/) - file path, absolute path dan relatif path
 
 ## Tujuan
 
