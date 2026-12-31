@@ -10,7 +10,8 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 4 - Gambar](04-gambar/) - elemen img, favicon, map, picture
 - [Bagian 5 - Daftar](05-daftar/) - daftar terurut, daftar tra terurut , daftar deskripsi 
 - [Bagian 6 - Elemen Blok dan Elemen Inline-Blok](06-elemen-blok-dan-elemen-inline-blok/) - elemen blok dan elemen inline block
-- [Bagian 7 - Atribut](06-atribut) - atribut, atribut global, atribut khusus 
+- [Bagian 7 - Atribut](07-atribut/) - atribut, atribut global, atribut khusus 
+- [Bagian 8 - Iframe](08-iframe/) - iframe
 
 ## Tujuan
 
