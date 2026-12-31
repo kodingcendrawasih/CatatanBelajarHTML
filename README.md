@@ -20,6 +20,7 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 14 - Elemen Semantik](14-elemen-semantik/) - elemen semantik
 - [Bagian 15 - Entitas, Simbol, Emoji](15-entitas-simbol-emoji/) - elemen, simbol, emoji
 - [Bagian 16 - Head](16-head/) - head
+- [Bagian 17 - Formulir](17-formulir/) - formulir
 
 ## Tujuan
 
