@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagian 12 - Dialog</title>
+</head>
+<body>
+    <h1>Bagian 12 - Dialog</h1>
+
+    <button id="tombolBuka">buka dialog</button>
+
+    <dialog id="dialog">
+        <p>hai manis, ini adalah dialog deng sedikit bantuan javascript</p>
+        <button id="tombolTutup">Tutup Dialog</button>
+    </dialog>
+
+    <script>
+        const TOMBOL_BUKA = document.getElementById('tombolBuka');
+        const TOMBOL_TUTUP = document.getElementById('tombolTutup');
+        const DIALOG = document.getElementById('dialog');
+
+        TOMBOL_BUKA.addEventListener('click', () => {
+            DIALOG.showModal();
+        })
+        TOMBOL_TUTUP.addEventListener('click', () => {
+            DIALOG.close()
+        })
+
+    </script>
+</body>
+</html>
