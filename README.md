@@ -17,7 +17,7 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 ## Tujuan
 
 - Memahami struktur dasar html
-- Merlatih membuat halaman web sederhana
+- Melatih membuat halaman web sederhana
 - Berlatih menggunakan Git dan Github
 
 ## Tentang Saya
