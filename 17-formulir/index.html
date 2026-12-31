@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id-ID">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagian 17 - Formulir</title>
+</head>
+<body>
+    <h1>Bagian 17 - Formulir</h1>
+
+    <p>formulir (1)</p>
+
+    <form action="#">
+        <div>
+            <label for="fnm">Nama :</label>
+            <input type="text" name="fnm" id="fnm" placeholder="masukan nama">
+        </div>
+       <div>
+            <label for="fnm">Usia :</label>
+            <input type="number" name="fnm" id="fnm" placeholder="masukan usia">
+       </div>
+       <button type="submit">Login</button>
+    </form>
+    
+    <p>formulir (2)</p>
+
+    <form action="#">
+        <fieldset>
+            <legend>Biodata</legend>
+            <div>
+                <label for="fnm">Nama :</label>
+                <input type="text" name="fnm" id="fnm" placeholder="masukan nama" required>
+            </div>
+            <div>
+                <label for="ftglLahir">Tanggal Lahir :</label>
+                <input type="number" name="ftglLahir" id="ftglLahir" placeholder="masukan tanggal lahir" required>
+            </div>
+            <div>
+                <label for="ftempLahir">Tempat Lahir :</label>
+                <input type="number" name="ftemLahir" id="ftemLahir" placeholder="masukan tempat lahir" required>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Bahasa Pemrograman Favorit</legend>
+
+            <span>
+                <input type="checkbox" name="" id="">
+                <label for="">Python</label>
+            </span>
+
+            <span>
+                <input type="checkbox" name="" id="">
+                <label for="">JavaScript</label>
+            </span>
+
+            <span>
+                <input type="checkbox" name="" id="">
+                <label for="">Golang</label>
+            </span>
+
+            <span>
+                <input type="checkbox" name="" id="">
+                <label for="">C++</label>
+            </span>
+        </fieldset>
+
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
