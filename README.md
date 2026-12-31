@@ -14,6 +14,9 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 8 - Iframe](08-iframe/) - iframe
 - [Bagian 9 - File Path](09-file-path/) - file path, absolute path dan relatif path
 - [Bagian 10 - Kode Komputer](10-kode-komputer/) - elemen code, kbd, pre, var, samp
+- [Bagian 11 - Tabel](11-tabel/) - tabel
+- [Bagian 12 - Dialog](12-dialog/) - dialog
+
 
 ## Tujuan
 
