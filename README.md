@@ -8,6 +8,7 @@ Repositori ini berisi catatan belajar koding cendrawasih mengikuti beberapa jalu
 - [Bagian 2 - Elemen Teks dan Pemformatan](02-elemen-teks-dan-pemformatan/) - heading, paragraf, quote, dan pemformatan teks
 - [Bagian 3 - Tautan atau Link](03-tautan/) - elemen tautan, jenis-jenis dan contoh penggunaan ancor link atau bookmark
 - [Bagian 4 - Gambar](04-gambar/) - elemen img, favicon, map, picture
+- [Bagian 5 - Daftar](05-daftar/) - daftar terurut, daftar tra terurut , daftar deskripsi 
 
 ## Tujuan
 
